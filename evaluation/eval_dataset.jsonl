@@ -1,0 +1,4 @@
+{"query": "What model is proposed in the paper?", "ground_truth": "The paper proposes a conditional autoencoder latent factor asset pricing model."}
+{"query": "What key economic restriction does the model impose?", "ground_truth": "It imposes the no-arbitrage restriction."}
+{"query": "How does the paper describe out-of-sample pricing errors versus leading factor models?", "ground_truth": "It reports out-of-sample pricing errors that are much smaller and generally insignificant."}
+{"query": "Who signed the corporate contract?", "ground_truth": "I do not know based on the provided documents."}

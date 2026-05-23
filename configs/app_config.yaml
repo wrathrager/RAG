@@ -1,0 +1,6 @@
+# Application configuration for RAG system
+
+chroma_db_dir: "data/processed/chroma_db/"
+retriever_top_k: 10
+reranker_model: "cross-encoder/ms-marco-MiniLM-L-6-v2"
+llm_model: "models/gemini-2.5-flash"
